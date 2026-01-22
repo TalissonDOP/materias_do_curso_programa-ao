@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Alfabetização Infantil Interativa</title>
+
+<style>
+body {
+    font-family: "Comic Sans MS", Arial, sans-serif;
+    background-color: #FFFDF7;
+    color: #333;
+    margin: 0;
+    padding: 15px;
+}
+
+h1, h2, h3 {
+    color: #4FC3F7;
+    text-align: center;
+}
+
+.capa {
+    background-color: #FFF176;
+    padding: 30px 15px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.capa img {
+    max-width: 220px;
+    width: 100%;
+}
+
+.secao {
+    margin-top: 40px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.1);
+}
+
+.atividade {
+    background-color: #E3F2FD;
+    border-left: 6px solid #4FC3F7;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+}
+
+img.ilustracao {
+    max-width: 180px;
+    width: 100%;
+    display: block;
+    margin: 15px auto;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.alfabeto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.letra {
+    background-color: #F48FB1;
+    color: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    font-size: 1.4em;
+}
+
+.letra span {
+    display: block;
+    font-size: 0.9em;
+    margin-top: 5px;
+}
+
+input[type="text"], textarea {
+    width: 95%;
+    padding: 8px;
+    margin-top: 5px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1em;
+}
+
+input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+footer {
+    margin: 50px 0 20px;
+    text-align: center;
+    font-size: 0.9em;
+    color: #777;
+}
+</style>
+</head>
+
+<body>
+
+<div class="capa">
+    <h1>Alfabetização Infantil</h1>
+    <p>Aprender a ler brincando 📚</p>
+    <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png">
+</div>
+
+<!-- SEMANA 1 -->
+<div class="secao">
+<h2>Semana 1 – Vogais</h2>
+<img class="ilustracao" src="https://cdn-icons-png.flaticon.com/512/3461/3461640.png">
+
+<div class="atividade">
+<h3>Atividades Interativas</h3>
+
+<!-- Descrição -->
+<p><em>Descrição: Esta atividade ajuda a criança a reconhecer e identificar as vogais, além de relacioná-las com palavras e imagens do dia a dia.</em></p>
+
+<p>1. Escreva abaixo todas as vogais que você conhece:</p>
+<textarea placeholder="A E I O U"></textarea>
+
+<p>2. Circule a vogal correta nas palavras:</p>
+<p>Ex.: C_ SA → <input type="text" placeholder="_"> </p>
+<p>Ex.: P_ TO → <input type="text" placeholder="_"></p>
+
+<p>3. Ligue cada vogal à figura correta (faça um desenho ou escreva o nome da figura):</p>
+<textarea placeholder="Ex.: A → Abelha"></textarea>
+
+<p>4. Escolha a vogal do dia e desenhe objetos que começam com ela:</p>
+<textarea placeholder="Minha vogal do dia é: ..."></textarea>
+</div>
+</div>
+
+<!-- SEMANA 2 -->
+<div class="secao">
+<h2>Semana 2 – Sílabas Simples</h2>
+<img class="ilustracao" src="https://cdn-icons-png.flaticon.com/512/201/201818.png">
+
+<div class="atividade">
+<h3>Atividades Interativas</h3>
+
+<!-- Descrição -->
+<p><em>Descrição: A criança começa a juntar letras em sílabas e formar palavras, exercitando leitura e escrita de forma prática e divertida.</em></p>
+
+<p>1. Complete as sílabas faltantes nas palavras:</p>
+<p>B_ LA → <input type="text" placeholder="_"></p>
+<p>C_ SA → <input type="text" placeholder="_"></p>
+
+<p>2. Forme palavras usando estas sílabas: BA, BE, BI, BO, BU</p>
+<textarea placeholder="Ex.: BOLA, BONECA"></textarea>
+
+<p>3. Separe as palavras em sílabas (use traços):</p>
+<p>Ex.: MACACO → <input type="text" placeholder="MA-CA-CO"></p>
+<p>Ex.: ELEFANTE → <input type="text" placeholder="E-LE-FAN-TE"></p>
+</div>
+</div>
+
+<!-- SEMANA 3 -->
+<div class="secao">
+<h2>Semana 3 – Formação de Palavras</h2>
+<img class="ilustracao" src="https://cdn-icons-png.flaticon.com/512/2784/2784445.png">
+
+<div class="atividade">
+<h3>Atividades Interativas</h3>
+
+<!-- Descrição -->
+<p><em>Descrição: As crianças praticam completar palavras e associá-las a imagens, reforçando a ortografia e o reconhecimento de objetos do cotidiano.</em></p>
+
+<p>1. Complete as palavras com as letras que faltam:</p>
+<p>__OCA → <input type="text" placeholder="C"></p>
+<p>P__TO → <input type="text" placeholder="A"></p>
+
+<p>2. Escreva palavras a partir das figuras (descreva ou desenhe):</p>
+<textarea placeholder="Ex.: RATO, GATO"></textarea>
+
+<p>3. Jogo da memória: escreva as palavras correspondentes às figuras:</p>
+<textarea placeholder="Ex.: Abelha → A"></textarea>
+</div>
+</div>
+
+<!-- SEMANA 4 -->
+<div class="secao">
+<h2>Semana 4 – Leitura e Escrita</h2>
+<img class="ilustracao" src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png">
+
+<div class="atividade">
+<h3>Atividades Interativas</h3>
+
+<!-- Descrição -->
+<p><em>Descrição: Atividades de leitura e escrita para que a criança pratique frases, nomes e conte histórias, estimulando criatividade e comunicação.</em></p>
+
+<p>1. Complete as frases:</p>
+<p>O gato __ no telhado. → <input type="text" placeholder="_"></p>
+<p>Eu gosto de __. → <input type="text" placeholder="_"></p>
+
+<p>2. Escreva seu nome completo:</p>
+<input type="text" placeholder="Nome completo">
+
+<p>3. Escreva uma frase sobre seu dia:</p>
+<textarea placeholder="Minha frase..."></textarea>
+
+<p>4. Desenhe ou descreva a história coletiva da turma:</p>
+<textarea placeholder="Ex.: Hoje fomos à escola e aprendemos..."></textarea>
+</div>
+</div>
+
+<!-- ALFABETO -->
+<div class="secao">
+<h2>Alfabeto Completo</h2>
+<p style="text-align:center;">Leia e fale em voz alta</p>
+
+<div class="alfabeto">
+<div class="letra">A <span>Abelha</span></div>
+<div class="letra">B <span>Bola</span></div>
+<div class="letra">C <span>Casa</span></div>
+<div class="letra">D <span>Dado</span></div>
+<div class="letra">E <span>Elefante</span></div>
+<div class="letra">F <span>Foca</span></div>
+<div class="letra">G <span>Gato</span></div>
+<div class="letra">H <span>Helicóptero</span></div>
+<div class="letra">I <span>Igreja</span></div>
+<div class="letra">J <span>Jacaré</span></div>
+<div class="letra">K <span>Kite</span></div>
+<div class="letra">L <span>Lua</span></div>
+<div class="letra">M <span>Macaco</span></div>
+<div class="letra">N <span>Navio</span></div>
+<div class="letra">O <span>Ovo</span></div>
+<div class="letra">P <span>Pato</span></div>
+<div class="letra">Q <span>Queijo</span></div>
+<div class="letra">R <span>Rato</span></div>
+<div class="letra">S <span>Sapo</span></div>
+<div class="letra">T <span>Tatu</span></div>
+<div class="letra">U <span>Uva</span></div>
+<div class="letra">V <span>Vaca</span></div>
+<div class="letra">W <span>Web</span></div>
+<div class="letra">X <span>Xícara</span></div>
+<div class="letra">Y <span>Yoga</span></div>
+<div class="letra">Z <span>Zebra</span></div>
+</div>
+</div>
+
+<footer>
+<p>© 2026 – Alfabetização Infantil</p>
+<p>Educar com carinho 💙</p>
+<p><strong>Marleide Cruz 💙</strong></p>
+</footer>
+
+</body>
+</html>
